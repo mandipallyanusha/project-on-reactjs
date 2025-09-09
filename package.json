@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "formik": "^2.4.6",
+    "json": "^11.0.0",
+    "react-router-dom": "^7.8.2",
+    "yup": "^1.7.0"
+  }
+}

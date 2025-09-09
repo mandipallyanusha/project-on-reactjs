@@ -1,0 +1,121 @@
+{
+  "admin": [
+    {
+      "id": "1",
+      "admin_id": "an_admin",
+      "password": "an@123"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "user_id": "sam123",
+      "user_name": "same@11",
+      "password": "same@",
+      "email": "same@outlook.com"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "category_id": 1,
+      "category_name": "java"
+    },
+    {
+      "id": "2",
+      "category_id": 2,
+      "category_name": ".NET"
+    },
+    {
+      "id": "3",
+      "category_id": 3,
+      "category_name": "python"
+    }
+  ],
+  "videos": [
+    {
+      "id": "9086",
+      "video_id": 0,
+      "tittle": "java",
+      "url": "https://www.youtube.com/embed/UmL5Zsjorw4",
+      "description": "java",
+      "category_id": 1,
+      "like": 99,
+      "view": 9,
+      "dislikes": 5,
+      "commit": "",
+      "video_id ": 6,
+      "comments": "more vds"
+    },
+    {
+      "id": "9bff",
+      "video_id": 0,
+      "tittle": "java api",
+      "url": "https://www.youtube.com/embed/UmL5Zsjorw4",
+      "description": "conceptions",
+      "category_id": 1,
+      "like": 444,
+      "view": 93,
+      "dislikes": 0,
+      "commit": "",
+      "video_id ": 7,
+      "comments": " uploading more videos"
+    },
+    {
+      "id": "8601",
+      "video_id": 0,
+      "tittle": "java oops",
+      "url": "https://www.youtube.com/embed/vnSgM-JbmpE",
+      "description": "keep watch",
+      "category_id": 1,
+      "like": 543,
+      "view": 932,
+      "dislikes": 999,
+      "commit": "",
+      "video_id ": 8,
+      "comments": "good to see"
+    },
+    {
+      "id": "565e",
+      "video_id": 0,
+      "tittle": "python libraries",
+      "url": "https://www.youtube.com/embed/IoGRq8ocwRY",
+      "description": "python intro",
+      "category_id": 3,
+      "like": 435,
+      "view": 0,
+      "dislikes": 432,
+      "commit": "",
+      "video_id ": 12,
+      "comments": "more vds"
+    },
+    {
+      "id": "f6e9",
+      "video_id": 0,
+      "tittle": ".net",
+      "url": "https://www.youtube.com/embed/6BcPIvVfVAw",
+      "description": ".net",
+      "category_id": 2,
+      "like": 540,
+      "view": 10,
+      "dislikes": 908,
+      "commit": "",
+      "video_id ": 14,
+      "comments": "not bad"
+    },
+    {
+      "id": "57e0",
+      "video_id": 0,
+      "tittle": "python",
+      "url": "https://www.youtube.com/embed/QXeEoD0pB3E",
+      "description": ".net",
+      "category_id": 0,
+      "like": 540,
+      "view": 10,
+      "dislikes": 908,
+      "commit": "",
+      "video_id ": 44,
+      "comments": "share more"
+    }
+  ]
+}
